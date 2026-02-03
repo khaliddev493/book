@@ -1,0 +1,18 @@
+{% extends "base.html.twig" %}
+
+{% block title %}{{ book.title }}{% endblock %}
+
+{% block body %}
+
+<h1>{{ book.title }}</h1>
+
+<p><strong>Auteur :</strong> {{ book.author }}</p>
+
+<p>
+
+    <strong>date de publication :</strong> {{ book.publishedAt|date('d/m/y')}}
+</p>
+
+<a href="{{ path('book_index') }}">retour à la liste</a>
+
+{% endblock %}
